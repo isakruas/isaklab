@@ -1,4 +1,7 @@
-# Política de Privacidade — iSDR Station
+---
+title: Política de Privacidade — iSDR Station
+summary: Como o aplicativo iSDR Station trata os seus dados.
+---
 
 **Aplicativo:** iSDR Station
 **Pacote:** `com.isaklab.isdrstation`

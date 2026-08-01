@@ -1,4 +1,7 @@
-# Política de Privacidade — iSDR Drivers
+---
+title: Política de Privacidade — iSDR Drivers
+summary: Como o aplicativo iSDR Drivers trata os seus dados.
+---
 
 **Aplicativo:** iSDR Drivers
 **Pacote:** `com.isaklab.isdrdrivers`

@@ -1,4 +1,7 @@
-# Política de Privacidade — iSDR
+---
+title: Política de Privacidade — iSDR
+summary: Como o aplicativo iSDR trata os seus dados.
+---
 
 **Aplicativo:** iSDR
 **Pacote:** `com.isaklab.isdr`
