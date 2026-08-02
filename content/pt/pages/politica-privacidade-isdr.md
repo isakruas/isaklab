@@ -54,9 +54,19 @@ sobre o identificador do Android (SSAID) somado ao modelo da placa e do
 dispositivo, do qual são usados apenas os 16 primeiros caracteres. **Não é
 possível reverter esse valor para obter o identificador original do aparelho**,
 e ele não contém nome, e-mail, telefone, localização ou qualquer dado pessoal.
+Essa validação ocorre sob a base legal de cumprimento de contrato e legítimo interesse (proteção contra pirataria).
 
 Não enviamos nesse pedido: sua localização, seu indicativo, suas frequências,
 seus contatos, seus áudios ou qualquer conteúdo de operação.
+
+## Relatórios de Erro (Crash Reports)
+
+Os relatórios de falha do aplicativo são **opcionais e desligados por padrão**.
+Se você optar por enviá-los após uma falha, eles são transmitidos diretamente
+para a nossa API em `id.qsl.br`. **Não utilizamos serviços de terceiros** (como
+Google Crashlytics ou Sentry). O relatório contém apenas dados técnicos
+(versão do Android, modelo do aparelho e a linha de código do erro) para
+fins de diagnóstico.
 
 ## Permissões e por que existem
 
@@ -78,24 +88,42 @@ seus contatos, seus áudios ou qualquer conteúdo de operação.
 **Nenhum.** O aplicativo não integra serviços de publicidade, de análise de uso
 ou de redes sociais. Não vendemos nem cedemos dados a ninguém.
 
-## Crianças
+## Crianças e Menores de Idade
 
-O aplicativo é destinado a operadores de rádio e não é direcionado a menores de
-13 anos. Não coletamos dados de crianças.
+O aplicativo é uma ferramenta técnica de radioamadorismo e não é direcionado
+a menores de idade. Não temos como objetivo e não coletamos intencionalmente
+dados de crianças. Caso um menor opere a estação, a responsabilidade pelo
+consentimento, supervisão e pelo envio público do indicativo via rádio é
+exclusiva dos pais ou responsáveis legais, conforme o Estatuto da Criança e
+do Adolescente (ECA).
 
 ## Seus direitos
 
-Como não coletamos dados pessoais, não há dados sob nossa guarda para
-solicitar, corrigir ou excluir. Todos os dados gerados pelo uso ficam no seu
+Como não coletamos dados pessoais de forma contínua, não há perfis sob nossa
+guarda para solicitar, corrigir ou excluir. Todos os dados gerados pelo uso ficam no seu
 aparelho e são removidos ao desinstalar o aplicativo. Gravações que você tenha
 exportado para o armazenamento compartilhado permanecem lá até que você as
 apague.
+
+## Responsabilidade sobre a Transmissão
+
+O aplicativo controla o hardware de rádio do usuário. A transmissão de
+radiofrequência exige licença válida perante a autoridade reguladora local
+(no Brasil, a Anatel). A operação dentro ou fora das faixas permitidas é
+de **culpa exclusiva do usuário**. O iSDR atua como software passivo e
+exime-se de qualquer responsabilidade civil, perdas, danos, sanções ou
+interferências causadas pelo uso irregular da estação.
 
 ## Alterações nesta política
 
 Mudanças serão publicadas nesta mesma página, com a data de atualização
 revisada. Alterações relevantes serão comunicadas nas notas da versão.
 
-## Contato
+## Contato e Foro
 
-Dúvidas sobre esta política: **isakruas@gmail.com**
+Dúvidas e requisições ao Encarregado de Dados (DPO): **isakruas@gmail.com**
+
+Para dirimir quaisquer controvérsias, fica eleito o foro da Comarca do
+domicílio do desenvolvedor no Brasil (ou, caso aplicável pelo Código de
+Defesa do Consumidor, o foro do domicílio do usuário), renunciando-se
+a qualquer outro por mais privilegiado que seja.

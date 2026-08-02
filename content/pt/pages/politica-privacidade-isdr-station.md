@@ -50,19 +50,36 @@ Recomendamos operar dentro de uma rede privada ou por VPN.
 
 **Nenhum.**
 
-## Crianças
+## Crianças e Menores de Idade
 
-Destinado a operadores de rádio, não direcionado a menores de 13 anos.
+O aplicativo é um componente técnico de radioamadorismo e não é direcionado
+a menores de idade. Não temos como objetivo e não coletamos intencionalmente
+dados de crianças. Caso um menor utilize a estação, a responsabilidade pelo
+consentimento e supervisão é exclusiva dos pais ou responsáveis legais,
+conforme o Estatuto da Criança e do Adolescente (ECA).
 
 ## Seus direitos
 
 Não há dados pessoais sob nossa guarda. As configurações ficam no aparelho e
 somem ao desinstalar.
 
+## Responsabilidade sobre o Uso Remoto e Hardware
+
+O aplicativo permite operar hardwares de rádio remotamente. A operação
+desses equipamentos dentro ou fora das normas aplicáveis é de **culpa
+exclusiva do usuário**. O aplicativo atua apenas como condutor passivo dos
+dados, e o desenvolvedor exime-se de responsabilidade civil, perdas,
+danos, invasões de rede, sanções regulatórias ou interferências.
+
 ## Alterações nesta política
 
 Mudanças serão publicadas nesta mesma página, com a data revisada.
 
-## Contato
+## Contato e Foro
 
-**isakruas@gmail.com**
+Dúvidas e requisições ao Encarregado de Dados (DPO): **isakruas@gmail.com**
+
+Para dirimir quaisquer controvérsias, fica eleito o foro da Comarca do
+domicílio do desenvolvedor no Brasil (ou, caso aplicável pelo Código de
+Defesa do Consumidor, o foro do domicílio do usuário), renunciando-se
+a qualquer outro por mais privilegiado que seja.
